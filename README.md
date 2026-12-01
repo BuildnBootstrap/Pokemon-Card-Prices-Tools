@@ -23,6 +23,7 @@ All links were checked live as of June 2026. Contributions welcome — see [Cont
 - [Pokémon Wizard](https://www.pokemonwizard.com/) - Hourly-updated card and sealed pricing (from TCGplayer) with free collection tracking, price alerts, and market-trend stats.
 - [Card Hedge](https://ai.cardhedger.com/price-guide/category/pokemon) - Trading-card price guide with a Pokémon section tracking real-time values, price history, and sales data.
 - [TCG Price Tracker](https://tcgpricetracker.com/) - Tracks card and sealed prices across Cardmarket, TCGplayer, and eBay, with cross-marketplace arbitrage alerts and CSV/webhook export.
+- [Chaseboard](https://getchaseboard.com/) - Wishlist board for Pokémon cards, raw or graded, with push and email alerts when an eBay US listing lands in your price range (free plan available).
 
 ## Market Data & Indices
 
